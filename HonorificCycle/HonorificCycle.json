@@ -1,0 +1,16 @@
+{
+  "Author": "Nainaiowo",
+  "Name": "Honorific Cycle",
+  "InternalName": "HonorificCycle",
+  "DownloadCount": 0,
+  "Punchline": "Cycle custom Honorific titles.",
+  "Description": "Lets you create and rotate custom Honorific titles with color, glow, gradient, and animation options.",
+  "RepoUrl": "https://github.com/Nainaiowo/honorific-cycle",
+  "ApplicableVersion": "any",
+  "Tags": [
+    "honorific",
+    "title",
+    "cosmetic",
+    "cycle"
+  ]
+}
